@@ -1,0 +1,7 @@
+name: Docker DOCKCOM Pipeline
+
+on:
+  push:
+    branches: [main]
+
+  
